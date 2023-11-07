@@ -8,3 +8,6 @@ klik `Finish` tetapi jika ingin mencoba apakah `Password` yang digunakan  sudah 
 dibawah ini maka berhasil mengconnectkannya ke MariaDB
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/aea80439-8f5a-43ef-836a-04d3e862761a)
+
+### Syntax Mebuat Database
+
