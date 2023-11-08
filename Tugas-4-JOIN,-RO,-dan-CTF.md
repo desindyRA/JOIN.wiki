@@ -1,4 +1,4 @@
- ### Connect Database
+ # Connect Database
 1. Membuka DBeaver kemudian mengconectkannya ke mariadb dengan cara klik  `Database => New Database Connection => pillih Mariadb => Next`
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/fa6b077c-8348-4d16-81b0-8f35a5c21908)
@@ -9,7 +9,7 @@ dibawah ini maka berhasil mengconnectkannya ke MariaDB
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/aea80439-8f5a-43ef-836a-04d3e862761a)
 
-### Syntax Mebuat Database
+# Syntax Membuat Database
 1. Membuat `Create` databsase dengan nama `sampel_university` dalam syntax ini digunakan untuk membuat sebuah databse dengan nama `sampel_university` dalam database ini akan memuat semua table yang akan kita buat nantinya. kemuian membuat syntax `use sampel_university` yang dimana perintah syntax ini gunakan untukmengubah isi basis data yang aktif menjadi `sampel_univerisity`
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/88d00ac6-35dc-4dd1-ae02-a66896e4fc25)
@@ -81,3 +81,6 @@ yang mereferences dalam table classroom `bulding, room_number`
 3. Jika sudah maka di exceute satu persatu sesuai urutan, dari yang tidak ada foreign key nya terlebih dahulu dikarenakan jika neg excute yang ada foreign key nya terlebih dahulu maka akan terjadi eror, dikarenakan foreign key mereferences kedalam tabel lain.
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/d08de99a-ff49-4c2d-9160-2207e61e5843)
+
+# Create View
+
