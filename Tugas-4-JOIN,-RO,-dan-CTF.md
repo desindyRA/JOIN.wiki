@@ -21,11 +21,18 @@ dibawah ini maka berhasil mengconnectkannya ke MariaDB
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/f57d8a5a-fc30-4624-9363-a44dec3f4ecd)
 
 * Table Department 
-> dalam table Department dengan syntax `create table department` tabel tersebut meruapakan sebuah tabel yang berfungsi untuk menyipan sebuah informasi yang menyangkut dapartment atau memuat semua informasi yang nantinya berkaitan dengan dapartment, didalma table department terdapat sebuah `building` `dept_name` ` budget numeric`yang dimana pada `budget numeric` ini meruapakan sebuah primary key. 
+> dalam table Department dengan syntax `create table department` tabel tersebut merupakan sebuah tabel yang berfungsi untuk menyimpan sebuah informasi yang menyangkut dapartment atau memuat semua informasi yang nantinya berkaitan dengan dapartment, didalma table department terdapat sebuah `building` `dept_name` dan ` budget numeric`yang dimana pada `budget numeric` ini meruapakan sebuah primary key. 
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/f76ab778-4af3-4236-9c18-4b7baea69c72)
 
 * Table Course 
-> dalam table Department dengan syntax `create table department` tabel tersebut meruapakan sebuah tabel yang berfungsi untuk menyipan sebuah informasi yang menyangkut dapartment atau memuat semua informasi yang nantinya berkaitan dengan dapartment
+> dalam table course dengan syntax `create table Course` tabel tersebut merupakan sebuah tabel yang berfungsi untuk menyimpan sebuah informasi mata kuliah yang ditawarkan pada sebuah universitas atau memuat semua informasi yang nantinya berkaitan dengan course, didalam table course terdapat sebuah `course_id` `title` `dept_name` `credits` `check`, dan terdapat sebuah primary key `course_id` dan juga ada tambahan yaitu trdapat sebuah foreign key `dept_name` yang mereference dari table dapartment `dept_name`
+_Foreign Key merupakan sebuah konsep didalam basis data yang resioal yang dimana digunakan untuk membangun seuatu hubungan antara satu table dengan table yang lain yang terdapat pada kolom dalam sebuah table dengan mengacu pada primary key dalam table lain _
 
+![image](https://github.com/desindyRA/JOIN/assets/133197588/b14158b6-7029-43bf-97fd-2368af560aae)
+
+* Table instructor
+> dalam table instuctor dengan syntax `create table instructor` tabel tersebut merupakan sebuah table yang dimana berfungsi untuk menyimpan informasi terkait instruktur yang mengajar pada suatu universitas, didalam table sebuah `ID` `name` `dept_name` `salary`, kemudian terdapat sebuah primary key berupa`course_id` dan juga terdapat sebuah foreign key `dept_name` yang mereference ke table dapartment `dept_name`
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/40e95ed2-6944-4cef-8eab-d9d0f70d592d)
 
