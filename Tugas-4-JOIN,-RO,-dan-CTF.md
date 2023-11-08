@@ -72,4 +72,9 @@ yang mereferences dalam table classroom `bulding, room_number`
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/077c6463-9a94-419f-97cf-bd978539d545)
 
+* Insert_Into
+> dalam perintah insert into digunakan untuk memasukkan data baru kedalam table `time_slot` yang dimana terdapat value, value ini nanti berrfungi sebagai pernyataan untuk menguraikan nilai-nilai yang akan dimasukkan kedalam kolom table `time_slot` secara berurutan, semisal ada `insert into time_slot values ( 'A', 'M', 8, 0, 8, 50);` maka `A` masuk ke dalam kolom `time_slot`, `M` masuk ke dalam kolom `day`, `8` masuk ke dalam kolom `start_hr`, `o` masuk ke dalam kolom `start_min`, `8` masuk ke dalam kolom `end_hr`, `50` masuk ke dalam kolom `end_min` dan seterusnya.
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/4470468d-fda8-44ad-8534-25ad7e13ea39)
+
 
