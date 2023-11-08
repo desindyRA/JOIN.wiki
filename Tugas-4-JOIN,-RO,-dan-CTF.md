@@ -94,12 +94,12 @@ yang mereferences dalam table classroom `bulding, room_number`
 
 3.  Mebuat `create view Soal_3 as` yang diamana berfungsi untuk membuat sebuah tampilan baru bernama `Soal_3`, kemudian syntax `select A.name as student_name, B.name as instructor_name, C.dept_name` yang berfungsi untuk memilih tiga kolom yang masing masing diberikan sebuah alias yaitu  `name` dari tabel `student` dan juga `name` dari table `instructor` dan `dept_name` dari table `department`, setelah itu terdapat `from student A, instructor B, department C` yang dimana digunakan untuk mengidentifikasikan tiga table `student`, `instructor` dan `department` setelah itu terdapat `where A.dept_name = B.dept_name and C.dept_name = B.dept_name;` yang dimana digunakan untuk menyaring baris dimana nilai dalam kolom `dept_name` dari table `student` sama dengan nilai dalam kolom  `dept_name` dari table `instructor` dan juga nilai `dept_name` dari table `instructor` sama dengan nilai dalam kolom `dept_name` dari table `department`
 
+![image](https://github.com/desindyRA/JOIN/assets/133197588/83328413-bb7b-4b29-9a97-17b36793ab26)
+
 4. Trakhir jangan lupa untuk mengexecute satu persatu agar data yang diberikan masuk kedalam database atau bisa juga dengan cara mengurutkan sesuai perintah exceut nya kemudian tekan `ctrl+ a`, `alt + x` maka akan diexceute semua sesuai barisan.
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/53b8a08d-54b5-4937-b651-d4179b6726ee)
 
-
-![image](https://github.com/desindyRA/JOIN/assets/133197588/83328413-bb7b-4b29-9a97-17b36793ab26)
 
 
 # Hasil
