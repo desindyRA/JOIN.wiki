@@ -36,3 +36,11 @@ _Foreign Key merupakan sebuah konsep didalam basis data yang resioal yang dimana
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/40e95ed2-6944-4cef-8eab-d9d0f70d592d)
 
+* Table Section 
+> dalam table instuctor dengan syntax `create table section` tabel tersebut merupakan sebuah table yang dimana berfungsi untuk menyimpan informasi terkait dengan bagian- bagian dari mata kuliah yang ditawarkan. Didalam table section terdapat sebuah `course_id` `sec_id` `semester` `check` `year` `building` `room_number` `time_slot_id`, kemudian terdapat sebuah primary key berupa`course_id` dan juga terdapat sebuah foreign key `course_id` yang mereference ke table course `course_id`, dan juga terdapat `bulding, room_number`
+yang mereferences dalam table classroom `bulding, room_number`
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/9215d77a-a455-41e0-bd04-acbfd30fd3e0)
+
+* Table Teaches
+> dalam table instuctor dengan syntax `create table teaches` tabel tersebut merupakan sebuah table yang dimana berfungsi untuk menyimpan informasi terkait dosen/instruktur mengajar mata kuliah tertentu di bagian tertentu. Didalam tabe Teaches terdapat sebuah `ID` `course_id` `sec_id` `semester` `year`. kemudian terdapat sebuah primary key berupa `(ID, course_id, sec_id, semester, year)` dan juga terdapat sebuah foreign key `(course_id,sec_id, semester, year)` yang mereference ke table section `(course_id,sec_id, semester, year)` dan juga terdapat `(ID)` yang mereferences ke table instructor`ID`
