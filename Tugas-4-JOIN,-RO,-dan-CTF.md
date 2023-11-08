@@ -43,4 +43,33 @@ yang mereferences dalam table classroom `bulding, room_number`
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/9215d77a-a455-41e0-bd04-acbfd30fd3e0)
 
 * Table Teaches
-> dalam table instuctor dengan syntax `create table teaches` tabel tersebut merupakan sebuah table yang dimana berfungsi untuk menyimpan informasi terkait dosen/instruktur mengajar mata kuliah tertentu di bagian tertentu. Didalam tabe Teaches terdapat sebuah `ID` `course_id` `sec_id` `semester` `year`. kemudian terdapat sebuah primary key berupa `(ID, course_id, sec_id, semester, year)` dan juga terdapat sebuah foreign key `(course_id,sec_id, semester, year)` yang mereference ke table section `(course_id,sec_id, semester, year)` dan juga terdapat `(ID)` yang mereferences ke table instructor`ID`
+> dalam table teaches dengan syntax `create table teaches` tabel tersebut merupakan sebuah table yang dimana berfungsi untuk menyimpan informasi terkait dosen/instruktur mengajar mata kuliah tertentu di bagian tertentu. Didalam tabe Teaches terdapat sebuah `ID` `course_id` `sec_id` `semester` `year`. Kemudian terdapat sebuah primary key berupa `(ID, course_id, sec_id, semester, year)` dan juga terdapat sebuah foreign key `(course_id,sec_id, semester, year)` yang mereference ke table section `(course_id,sec_id, semester, year)` dan juga terdapat `(ID)` yang mereferences ke table instructor`ID`
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/afe2b063-bc7b-4758-bcd7-fafbe8ee2cb1)
+
+* Table Student 
+> dalam table student dengan syntax `create table student` tabel tersebut merupakan sebuah table yang dimana berfungsi untuk menyimpan informasi terkait dengan mahasiswa yang terdapat dialam suatu universitas. Didalam tabe student terdapat sebuah `ID` `name` `dept_name` `tot_cred`. kemudian terdapat sebuah primary key berupa `ID` dan juga terdapat sebuah foreign key `(dept_name)` yang mereferences ke table dapartment `dept_name`
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/65a087a4-75b1-40ed-831d-cc5635a81062)
+
+* Table Takes
+> dalam table takes dengan syntax `create table takes` tabel tersebut merupakan sebuah table yang dimana berfungsi untuk menyimpan informasi tentang mata kuliah apa saja yang telah diambil oleh mahasiswa dalam suatu universitas. Didalam tabel takes terdapat sebuah `ID` `course_id` `sec_id` `semester` `year` `grade`.  Kemudian terdapat sebuah primary key berupa `(ID, course_id, sec_id, semester, year)`, dan juga terdapat sebuah foreign key `(course_id,sec_id, semester, year)` yang mereferences ke table section `(course_id,sec_id, semester, year)` dan juga terdapat `(ID)` yang mereferences ke table student `ID` 
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/9524c7ac-5627-4daf-9db7-8bf5dcc68938)
+
+* Table Advisor
+> dalam table advisor dengan syntax `create table advisor` tabel tersebut merupakan sebuah table yang dimana berfungsi untuk menghubungkan instruktur yang berperan sebagai pembimbing dari mahasiswa  Didalam tabel advisor terdapat sebuah `s_ID` `i_ID` . Kemudian terdapat sebuah primary key berupa `(ID)`,  dan juga terdapat sebuah foreign key `(s_ID)` yang mereferences ke table student `(ID)` 
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/df018ee5-12ee-4adf-aa7b-8accaddceb44)
+
+* Table Time_slot
+> dalam table time_slot dengan syntax `create table time_slot` tabel tersebut merupakan sebuah table yang dimana berfungsi untuk menyimpan sebuah informasi terkait waktu  atau jadwal kuliah  Didalam tabel takes terdapat sebuah `time_slot_id` `day` `start_hr` `start_min` `end_hr` `end_min` Kemudian terdapat sebuah primary key berupa `(time_slot_id, day, start_hr, start_min)`
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/76af20be-1acd-4036-9c60-b8ecdff3b788)
+
+* Table Prereq
+> dalam table prereq dengan syntax `create table prereq` tabel tersebut merupakan sebuah table yang dimana berfungsi untuk menyimpan suatu mata kuliah yang memiliki sebuah prasayarat terdapat sebuah `course_id` `prereq_id`, Kemudian terdapat sebuah primary key berupa `(course_id, prereq_id)` dan juga  terdapat sebuah foreign key `(course_id)` yang mereferences ke table course `(course_id)` 
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/077c6463-9a94-419f-97cf-bd978539d545)
+
+
