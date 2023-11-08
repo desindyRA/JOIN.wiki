@@ -84,3 +84,10 @@ yang mereferences dalam table classroom `bulding, room_number`
 
 # Create View
 
+1. Mebuat `create view Soal_1 as` yang diamana berfungsi untuk membuat sebuah tampilan baru bernama `Soal_1`, kemudian syntax `select student.name, department.dept_name` yang berfungsi untuk memilih dua kolom yaitu  `name` dari tabel `student` dan juga `dept_name` dari table `departmen`, setelah itu terdapat `from student, department` yang dimana digunakan untuk mengidenifikasi tampilan `student` dan `department`, setelah itu terdapat where student.dept_name = department.dept_name` yang dimana digunakan untuk mengecek nilai yang cocok antara kolom `dept_name` dalan table `student` dan `dept_name` dalan table `department`
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/96ae74bb-f968-4e85-8da8-7b1f25a95367)
+
+2. Mebuat `create view Soal_2 as` yang diamana berfungsi untuk membuat sebuah tampilan baru bernama `Soal_2`, kemudian syntax `select student.name, department.dept_name` yang berfungsi untuk memilih dua kolom yaitu  `name` dari tabel `student` dan juga `dept_name` dari table `departmen`, setelah itu terdapat `from student` `join department on student.dept_name = department.dept_name` yang dimana digunakan untuk menggabungkan table `student` dan `department` menggunakan operasi join berdasarkan dengan kesamaan nilai kolom dari `dept_name`, setelah itu terdapat `where student.tot_cred > 100;` yang dimana digunakan untuk menyaring baris dimana nilai dari `tot_cred` dari table `student` lebih besar dari 100.
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/65f60eb5-cbf9-4988-9028-733926a102aa)
