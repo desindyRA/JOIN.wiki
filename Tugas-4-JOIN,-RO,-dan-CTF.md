@@ -14,5 +14,18 @@ dibawah ini maka berhasil mengconnectkannya ke MariaDB
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/88d00ac6-35dc-4dd1-ae02-a66896e4fc25)
 
-2. _vcnvbnbv_
+2. Kemudian adalah membuat sebuah table yang dimana didalam database `sampel_university` terdapat beberapa tabel, adapun penjelasan dari setiap tabel adalah sebagai berikut. 
+* Table Classrom
+>  dalam table classroom dengan syntax `create table classroom` tabel tersebut merupakan sebuah tabel yang berfungsi untuk menyimpan informasi terkait ruang kelas, didalam table classroom terdapat sebuah `bulding``room_number` `capacty`, yang dimana dari ketiga 3 atrribut tersebut `room_number` `capacty` merupakan sebuah primary key _primary key merupakan sebuah konsep didalam basis data yang dimana terdapat sekumpulan kolom pada sebuah tabel yang berfungsi untuk mengidentifikasi setiap tabel yang unik yang dimaksud adalah tidak boleh diperkenankan duplikat jika memiliki nilai yang sama_
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/f57d8a5a-fc30-4624-9363-a44dec3f4ecd)
+
+* Table Department 
+> dalam table Department dengan syntax `create table department` tabel tersebut meruapakan sebuah tabel yang berfungsi untuk menyipan sebuah informasi yang menyangkut dapartment atau memuat semua informasi yang nantinya berkaitan dengan dapartment, didalma table department terdapat sebuah `building` `dept_name` ` budget numeric`yang dimana pada `budget numeric` ini meruapakan sebuah primary key. 
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/f76ab778-4af3-4236-9c18-4b7baea69c72)
+
+* Table Course 
+> dalam table Department dengan syntax `create table department` tabel tersebut meruapakan sebuah tabel yang berfungsi untuk menyipan sebuah informasi yang menyangkut dapartment atau memuat semua informasi yang nantinya berkaitan dengan dapartment
+
 
