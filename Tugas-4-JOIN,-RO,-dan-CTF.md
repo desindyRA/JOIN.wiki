@@ -14,5 +14,5 @@ dibawah ini maka berhasil mengconnectkannya ke MariaDB
 
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/88d00ac6-35dc-4dd1-ae02-a66896e4fc25)
 
-
+2. 
 
