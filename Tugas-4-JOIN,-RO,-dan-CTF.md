@@ -78,3 +78,6 @@ yang mereferences dalam table classroom `bulding, room_number`
 ![image](https://github.com/desindyRA/JOIN/assets/133197588/4470468d-fda8-44ad-8534-25ad7e13ea39)
 
 
+3. Jika sudah maka di exceute satu persatu sesuai urutan, dari yang tidak ada foreign key nya terlebih dahulu dikarenakan jika neg excute yang ada foreign key nya terlebih dahulu maka akan terjadi eror, dikarenakan foreign key mereferences kedalam tabel lain.
+
+![image](https://github.com/desindyRA/JOIN/assets/133197588/d08de99a-ff49-4c2d-9160-2207e61e5843)
